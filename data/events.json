@@ -1,38 +1,17 @@
 {
-  "updatedAt": "2026-11-09T03:32:14Z",
+  "updatedAt": "2026-11-23T04:36:21Z",
   "sections": {
     "council": [],
-    "related": [],
+    "related": [
+      {
+        "title": "【タウンミーティング】SHIGAみらいトーク～わたしたちの暮らしとまちと交通の未来を考える～12月分開催決定！",
+        "dateText": "12月15日（火曜日）18:30〜",
+        "datetime": "2026-12-15",
+        "url": "https://www.pref.shiga.lg.jp/ra00/press-release/34930.html",
+        "tag": "関連（交通・税）"
+      }
+    ],
     "prefecture": [
-      {
-        "title": "合同企業説明会「WORKしが博」を開催します！",
-        "dateText": "11月11日（水曜日）13:30〜",
-        "datetime": "2026-11-11",
-        "url": "https://www.pref.shiga.lg.jp/fe00/press-release/33880.html",
-        "note": "開催期間：11月11日〜14日",
-        "tag": "滋賀県"
-      },
-      {
-        "title": "びわ博フェス2026を開催します",
-        "dateText": "11月14日（土曜日）",
-        "datetime": "2026-11-14",
-        "url": "https://www.pref.shiga.lg.jp/de52/press-release/34741.html",
-        "tag": "滋賀県"
-      },
-      {
-        "title": "滋賀の文化財講座「花湖さんの打出のコヅチ」サテライト会場を延暦寺根本中堂に設置します",
-        "dateText": "11月17日（火曜日）",
-        "datetime": "2026-11-17",
-        "url": "https://www.pref.shiga.lg.jp/sd00/press-release/bunkatusitu/34491.html",
-        "tag": "滋賀県"
-      },
-      {
-        "title": "【大津市】しが結主催婚活イベントを開催します！",
-        "dateText": "11月21日（土曜日）",
-        "datetime": "2026-11-21",
-        "url": "https://www.pref.shiga.lg.jp/ja00/press-release/34373.html",
-        "tag": "滋賀県"
-      },
       {
         "title": "令和８年度木育講座（製材所＆木育施設見学編）を開催します（受講生募集）",
         "dateText": "11月24日（火曜日）",
@@ -48,6 +27,13 @@
         "tag": "滋賀県"
       },
       {
+        "title": "合同企業説明会「しがジョブフェア2026冬」開催について",
+        "dateText": "11月28日（土曜日）10:30〜",
+        "datetime": "2026-11-28",
+        "url": "https://www.pref.shiga.lg.jp/fe00/press-release/33883.html",
+        "tag": "滋賀県"
+      },
+      {
         "title": "G-NETしがフェスタ2026を開催します！11月29日（日曜日）",
         "dateText": "11月29日（日曜日）",
         "datetime": "2026-11-29",
@@ -55,10 +41,24 @@
         "tag": "滋賀県"
       },
       {
+        "title": "日本の「書道」ユネスコ無形文化遺産登録審議直前！「書の国・近江」の魅力を東京・日本橋から発信！全国的にも珍しい書道専門学校 「淡海書道文化専門学校（滋賀県東近江市）」の 講師・学生による書道体験ワークショップを開催",
+        "dateText": "11月29日（日）13:30〜",
+        "datetime": "2026-11-29",
+        "url": "https://www.pref.shiga.lg.jp/sa30/press-release/34898.html",
+        "tag": "滋賀県"
+      },
+      {
         "title": "彦根市で彦根城世界遺産登録推進セミナーを開催します",
         "dateText": "12月5日（土曜日）13:00〜",
         "datetime": "2026-12-05",
         "url": "https://www.pref.shiga.lg.jp/sd00/press-release/hikonejo/34406.html",
+        "tag": "滋賀県"
+      },
+      {
+        "title": "木の岡ビオトープ　水鳥の観察会参加者募集",
+        "dateText": "12月6日（日曜日）",
+        "datetime": "2026-12-06",
+        "url": "https://www.pref.shiga.lg.jp/ha04/34864.html",
         "tag": "滋賀県"
       },
       {
@@ -83,115 +83,123 @@
         "tag": "滋賀県"
       },
       {
-        "title": "【三つ星企業認証式も同時開催！】令和８年度 湖国のリーダーの会トップセミナー を開催します！",
-        "dateText": "1月14日（木曜日）14:00〜",
-        "datetime": "2027-01-14",
-        "url": "https://www.pref.shiga.lg.jp/fg00/press-release/34058.html",
+        "title": "家棟川ビオトープ　水鳥の観察会　参加者募集！",
+        "dateText": "12月13日（日曜日）",
+        "datetime": "2026-12-13",
+        "url": "https://www.pref.shiga.lg.jp/ha04/34869.html",
+        "tag": "滋賀県"
+      },
+      {
+        "title": "人材不足解決に向けた共創戦略セミナーを開催します！",
+        "dateText": "12月17日（木曜日）13:30〜",
+        "datetime": "2026-12-17",
+        "url": "https://www.pref.shiga.lg.jp/fd00/press-release/34830.html",
         "tag": "滋賀県"
       }
     ],
     "city": [
       {
-        "title": "かんがる～広場（秋の製作・育児相談）",
-        "dateText": "11月09日(月曜日)",
-        "datetime": "2026-11-09",
-        "place": "こうせい駅前診療所横の生協ホール",
-        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/40891.html",
-        "note": "11月9日（月曜日）午前10時00分～11時00分",
+        "title": "「こあらっこ」子育て開放日",
+        "dateText": "11月26日(木曜日)ほか",
+        "datetime": "2026-11-26",
+        "place": "石部南まちづくりセンター大会議室",
+        "url": "https://www.city.shiga-konan.lg.jp/soshiki/sogo_seisaku/chiiki_sosei/3/matidukuri/ibento/30890.html",
+        "note": "第四木曜日開催（年間12回）午前10時から午後3時まで",
         "tag": "市主催"
       },
       {
-        "title": "園庭解放日11月（こども園SHION）",
-        "dateText": "11月09日(月曜日)",
-        "datetime": "2026-11-09",
-        "place": "こども園SHION",
-        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41813.html",
-        "note": "11月9日（月曜日）午前10時00分から11時00分",
+        "title": "つどいの広場くまさんとくらぶ（11月）",
+        "dateText": "11月27日(金曜日)",
+        "datetime": "2026-11-27",
+        "place": "菩提寺優愛保育園モンチ",
+        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41074.html",
+        "note": "11月27日（金曜日）午前10時00分～12時00分",
         "tag": "市主催"
       },
       {
-        "title": "湖南市人権なんでも相談（予約不要）",
-        "dateText": "11月09日(月曜日)ほか",
-        "datetime": "2026-11-09",
-        "place": "石部老人福祉センター・社会福祉センター",
-        "url": "https://www.city.shiga-konan.lg.jp/kurashi/sodan/jinkensoudan/30634.html",
+        "title": "令和8年度「家庭教育講座」参加者募集（おにぎりづくり、バランスボール体操）",
+        "dateText": "11月28日(土曜日)ほか",
+        "datetime": "2026-11-28",
+        "url": "https://www.city.shiga-konan.lg.jp/soshiki/kyoiku_iinkai/syougaigakusyu/4_1/ibento/41411.html",
         "tag": "市主催"
       },
       {
-        "title": "あいあいクラブ",
-        "dateText": "11月10日(火曜日)",
-        "datetime": "2026-11-10",
-        "place": "阿星あかつき保育園",
-        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41057.html",
-        "note": "11月10日(火曜日)午前10時～午前11時30分",
+        "title": "令和8年度ウォーキングフットボール体験会のお知らせ",
+        "dateText": "11月28日(土曜日)ほか",
+        "datetime": "2026-11-28",
+        "place": "甲賀高分子スタジアム",
+        "url": "https://www.city.shiga-konan.lg.jp/topics/41989.html",
+        "tag": "市主催"
+      },
+      {
+        "title": "発達障がい市民啓発講座を開催します！",
+        "dateText": "11月29日(日曜日)",
+        "datetime": "2026-11-29",
+        "place": "湖南市立甲西図書館2階会議室",
+        "url": "https://www.city.shiga-konan.lg.jp/event/42065.html",
+        "note": "14時～15時30分",
+        "tag": "市主催"
+      },
+      {
+        "title": "めだかのおへや（岩根まちづくりセンター）",
+        "dateText": "11月30日(月曜日)",
+        "datetime": "2026-11-30",
+        "place": "岩根まちづくりセンター",
+        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41076.html",
+        "note": "11月30日（月曜日）午前10時00分～午前11時30分",
+        "tag": "市主催"
+      },
+      {
+        "title": "リンリンおはなしかい",
+        "dateText": "11月30日(月曜日)",
+        "datetime": "2026-11-30",
+        "place": "石部子育て支援センターたんぽぽはうす",
+        "url": "https://www.city.shiga-konan.lg.jp/soshiki/kodomomirai/kodomokosodate/event/tanpopo/40703.html",
+        "note": "11月30日（月曜日）午前11時10分～11時30分",
         "tag": "市主催"
       },
       {
         "title": "湖南市女性の悩み相談（要予約）",
-        "dateText": "11月10日(火曜日)ほか",
-        "datetime": "2026-11-10",
+        "dateText": "12月01日(火曜日)ほか",
+        "datetime": "2026-12-01",
         "place": "サンライフ甲西（共同福祉施設）",
         "url": "https://www.city.shiga-konan.lg.jp/shisei/jinken_danjo/danjo/32906.html",
         "note": "月2回 火曜日・木曜日 14時30分～16時30分",
         "tag": "市主催"
       },
       {
-        "title": "つどいの広場おおぞら（11月）",
-        "dateText": "11月13日(金曜日)",
-        "datetime": "2026-11-13",
+        "title": "つどいの広場おおぞら（クリスマスリース作り）",
+        "dateText": "12月02日(水曜日)",
+        "datetime": "2026-12-02",
         "place": "つどいの広場おおぞら",
-        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41072.html",
-        "note": "11月13日（金曜日）午前10時30分から",
+        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41321.html",
+        "note": "12月2日（水曜日）午前10時30分から",
         "tag": "市主催"
       },
       {
-        "title": "つどいの広場くまさんとくらぶ（園庭開放）優愛保育園モンチ",
-        "dateText": "11月13日(金曜日)",
-        "datetime": "2026-11-13",
-        "place": "菩提寺優愛保育園モンチ",
-        "url": "https://www.city.shiga-konan.lg.jp/kosodate/asobi/41319.html",
-        "note": "11月13日（金曜日）午前10時00分～12時00分",
+        "title": "湖南市人権なんでも相談（予約不要）",
+        "dateText": "12月10日(木曜日)ほか",
+        "datetime": "2026-12-10",
+        "place": "石部老人福祉センター・社会福祉センター",
+        "url": "https://www.city.shiga-konan.lg.jp/kurashi/sodan/jinkensoudan/30634.html",
         "tag": "市主催"
       },
       {
-        "title": "令和8年度ウォーキングフットボール体験会のお知らせ",
-        "dateText": "11月14日(土曜日)ほか",
-        "datetime": "2026-11-14",
-        "place": "甲賀高分子スタジアム",
-        "url": "https://www.city.shiga-konan.lg.jp/topics/41989.html",
-        "tag": "市主催"
-      },
-      {
-        "title": "菩提寺の見どころをめぐるウォーキングイベントを開催します！",
-        "dateText": "11月14日(土曜日)",
-        "datetime": "2026-11-14",
-        "place": "菩提寺運動広場出発(菩提寺小学校横)",
-        "url": "https://www.city.shiga-konan.lg.jp/event/41195.html",
-        "tag": "市主催"
-      },
-      {
-        "title": "22nd青春祭（あおはるさい）2026開催‼",
-        "dateText": "11月15日(日曜日)ほか",
-        "datetime": "2026-11-15",
-        "place": "石部文化ホール",
-        "url": "https://www.city.shiga-konan.lg.jp/topics/41953.html",
-        "note": "令和8年11月15日日曜日",
+        "title": "12月22日開催 第5回「湖南市人権講座～新たな気づきの90分～」",
+        "dateText": "12月22日(火曜日)",
+        "datetime": "2026-12-22",
+        "place": "みくも地域人権福祉市民交流センター",
+        "url": "https://www.city.shiga-konan.lg.jp/soshiki/somu/jinken_yogo/4/kouza/42039.html",
+        "note": "令和8年12月22日（火曜日）午後7時から午後8時30分まで",
         "tag": "市主催"
       },
       {
         "title": "KONANスポーツデー(令和8年度)",
-        "dateText": "11月21日(土曜日)ほか",
-        "datetime": "2026-11-21",
+        "dateText": "01月16日(土曜日)ほか",
+        "datetime": "2027-01-16",
         "place": "湖南市総合体育館",
         "url": "https://www.city.shiga-konan.lg.jp/topics/40385.html",
         "note": "各回19時～21時",
-        "tag": "市主催"
-      },
-      {
-        "title": "令和8年度「家庭教育講座」参加者募集（おにぎりづくり、バランスボール体操）",
-        "dateText": "11月21日(土曜日)ほか",
-        "datetime": "2026-11-21",
-        "url": "https://www.city.shiga-konan.lg.jp/soshiki/kyoiku_iinkai/syougaigakusyu/4_1/ibento/41411.html",
         "tag": "市主催"
       }
     ]
