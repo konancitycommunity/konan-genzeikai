@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14",
+  "fetched_at": "2026-12-21",
   "sources": [
     {
       "name": "湖南市 パブリックコメント（公式一覧）",
@@ -12,36 +12,28 @@
   ],
   "items": [
     {
-      "id": "shiga-633580a0e7",
-      "title": "問い合わせ先",
-      "org": "滋賀県",
-      "status": "open",
-      "period": "総務部行政経営推進課077-528-3290",
-      "url": "https://www.pref.shiga.lg.jp/soshiki/14864.html"
-    },
-    {
       "id": "shiga-d7edfeecaa",
       "title": "意見・情報の募集期間",
       "org": "滋賀県",
       "status": "open",
-      "period": "2026-10-23～2026-11-22",
+      "period": "2026-12-18～2027-01-18",
       "url": "https://www.pref.shiga.lg.jp/bj00/10105.html"
     },
     {
-      "id": "shiga-road-decarbonization-plan",
-      "title": "滋賀県道路脱炭素化推進計画（素案）",
+      "id": "shiga-633580a0e7",
+      "title": "問い合わせ先",
       "org": "滋賀県",
-      "status": "closed",
-      "period": "2026-08-06～2026-09-07",
-      "url": "https://www.pref.shiga.lg.jp/ha03/32258.html"
+      "status": "open",
+      "period": "琵琶湖環境部琵琶湖保全再生課",
+      "url": "https://www.pref.shiga.lg.jp/soshiki/14864.html"
     },
     {
-      "id": "shiga-tax-specific-personal-information-assessment",
-      "title": "県税賦課徴収事務の特定個人情報保護評価書（案）",
+      "id": "shiga-6036487017",
+      "title": "次期「滋賀県行政経営方針」（素案）",
       "org": "滋賀県",
       "status": "closed",
-      "period": "2026-07-01～2026-07-31",
-      "url": "https://www.pref.shiga.lg.jp/bg00/32260.html"
+      "period": "2026-10-23～2026-11-22",
+      "url": "https://www.pref.shiga.lg.jp/bj00/10105.html"
     },
     {
       "id": "konan-city-planning-master-plan-3",
@@ -51,14 +43,6 @@
       "period": "2026-06-15～2026-07-06",
       "url": "https://www.city.shiga-konan.lg.jp/shisei/kocho/paburikku_komento/r8/40567.html",
       "note": "9人（24件）"
-    },
-    {
-      "id": "shiga-12th-traffic-safety-plan",
-      "title": "第12次滋賀県交通安全計画（素案）",
-      "org": "滋賀県",
-      "status": "closed",
-      "period": "2026-03-30～2026-04-30",
-      "url": "https://www.pref.shiga.lg.jp/bj00/10105.html"
     },
     {
       "id": "konan-85143c32db",
